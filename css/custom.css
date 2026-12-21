@@ -1,0 +1,188 @@
+:root {
+  --workshop-ink: #1d3028;
+  --workshop-green: #285742;
+  --workshop-dark: #19392d;
+  --workshop-tint: #e8eee4;
+  --workshop-paper: #faf9f4;
+  --workshop-accent: #d7ec9d;
+  --bs-body-bg: var(--workshop-paper);
+  --bs-body-color: var(--workshop-ink);
+  --bs-secondary-color: #53635a;
+  --bs-border-color: #cbd4c8;
+  --bs-link-color: var(--workshop-green);
+  --bs-link-color-rgb: 40, 87, 66;
+  --bs-link-hover-color: var(--workshop-dark);
+  --bs-link-hover-color-rgb: 25, 57, 45;
+}
+
+.site-header,
+.site-footer {
+  background-color: #fffefa;
+}
+
+.navbar {
+  --bs-navbar-color: var(--workshop-ink);
+  --bs-navbar-hover-color: var(--workshop-green);
+  --bs-navbar-active-color: var(--workshop-dark);
+  --bs-navbar-brand-color: var(--workshop-dark);
+}
+
+.navbar .nav-link {
+  padding-inline: 0.8rem;
+  border-radius: var(--bs-border-radius);
+}
+
+.navbar .nav-link.active,
+.navbar [aria-current="location"] {
+  background-color: var(--workshop-tint);
+  font-weight: 600;
+}
+
+.brand-mark {
+  width: 1.55rem;
+  height: 1.55rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: linear-gradient(140deg, transparent 44%, currentColor 45% 55%, transparent 56%);
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 1090;
+  inset: 0.5rem auto auto 0.5rem;
+  padding: 0.6rem 1rem;
+  background-color: var(--workshop-paper);
+}
+
+:is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #a34a24;
+  outline-offset: 3px;
+}
+
+.home-hero {
+  background-color: var(--workshop-dark);
+  color: #fffefa;
+}
+
+.home-hero__description {
+  max-width: 38ch;
+  color: #e4ede3;
+}
+
+.section-label {
+  color: var(--workshop-accent);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.workshop-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-hero .workshop-image {
+  min-height: 340px;
+}
+
+.section-tint {
+  background-color: var(--workshop-tint);
+}
+
+.page-intro {
+  max-width: 52rem;
+}
+
+.card {
+  --bs-card-bg: #fffefa;
+}
+
+.service-card:target {
+  border-color: var(--workshop-green);
+  box-shadow: inset 0 0 0 1px var(--workshop-green);
+}
+
+.service-badge {
+  background-color: var(--workshop-tint);
+  color: var(--workshop-dark);
+}
+
+.service-price {
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--workshop-green);
+  --bs-btn-border-color: var(--workshop-green);
+  --bs-btn-hover-bg: var(--workshop-dark);
+  --bs-btn-hover-border-color: var(--workshop-dark);
+  --bs-btn-active-bg: var(--workshop-dark);
+  --bs-btn-active-border-color: var(--workshop-dark);
+  --bs-btn-disabled-bg: var(--workshop-green);
+  --bs-btn-disabled-border-color: var(--workshop-green);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--workshop-green);
+  --bs-btn-border-color: var(--workshop-green);
+  --bs-btn-hover-color: var(--workshop-dark);
+  --bs-btn-hover-bg: var(--workshop-tint);
+  --bs-btn-hover-border-color: var(--workshop-green);
+  --bs-btn-active-color: var(--workshop-dark);
+  --bs-btn-active-bg: var(--workshop-tint);
+  --bs-btn-active-border-color: var(--workshop-green);
+}
+
+.btn-accent {
+  --bs-btn-color: var(--workshop-dark);
+  --bs-btn-bg: var(--workshop-accent);
+  --bs-btn-border-color: var(--workshop-accent);
+  --bs-btn-hover-color: var(--workshop-dark);
+  --bs-btn-hover-bg: #e4f5b8;
+  --bs-btn-hover-border-color: #e4f5b8;
+  --bs-btn-active-color: var(--workshop-dark);
+  --bs-btn-active-bg: #c4dc86;
+  --bs-btn-active-border-color: #c4dc86;
+  font-weight: 650;
+}
+
+.accordion {
+  --bs-accordion-active-color: var(--workshop-dark);
+  --bs-accordion-active-bg: var(--workshop-tint);
+}
+
+.form-control,
+.form-select {
+  border-color: #849388;
+  background-color: #fffefa;
+}
+
+.form-check-input {
+  border-color: #849388;
+}
+
+.form-check-input:checked {
+  border-color: var(--workshop-green);
+  background-color: var(--workshop-green);
+}
+
+@media (max-width: 991.98px) {
+  .home-hero .workshop-image {
+    height: auto;
+    min-height: 0;
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .table {
+    font-size: 0.86rem;
+  }
+
+  .table > :not(caption) > * > * {
+    padding-inline: 0.35rem;
+  }
+}

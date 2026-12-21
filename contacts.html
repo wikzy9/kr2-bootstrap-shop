@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Велошаг</title>
+  <meta name="description" content="Учебные контакты веломастерской Велошаг и ответы на частые вопросы посетителей.">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable skip-link" href="#main">К содержимому</a>
+  <header class="site-header border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-inline-flex align-items-center gap-2" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span> Велошаг
+      </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu" aria-controls="site-menu" aria-expanded="false" aria-label="Открыть или закрыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="site-menu">
+          <ul class="navbar-nav ms-auto gap-md-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalog.html">Услуги</a></li>
+            <li class="nav-item"><a class="nav-link" href="order.html">Запись</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contacts.html" aria-current="page">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1" id="main">
+    <section class="container py-5" aria-labelledby="contact-title">
+      <div class="page-intro mb-4">
+        <h1 class="display-5 fw-semibold" id="contact-title">Контакты</h1>
+        <p class="lead text-body-secondary mb-0">График и район работы вымышленной веломастерской.</p>
+      </div>
+      <div class="row g-4 align-items-start">
+        <div class="col-12 col-lg-5">
+          <section class="card" aria-labelledby="hours-title">
+            <div class="card-body p-4">
+              <h2 class="h4 mb-3" id="hours-title">Веломастерская «Велошаг»</h2>
+              <dl class="mb-4">
+                <dt>Район</dt>
+                <dd>Москва, метро «Сокол»</dd>
+                <dt>График</dt>
+                <dd>Вт–Пт 11:00–20:00<br>Сб–Вс 10:00–18:00<br>Понедельник — выходной</dd>
+              </dl>
+              <a class="btn btn-primary" href="order.html">Открыть форму записи</a>
+            </div>
+          </section>
+        </div>
+        <div class="col-12 col-lg-7">
+          <section id="questions" aria-labelledby="questions-title">
+            <h2 class="h4 mb-3" id="questions-title">Частые вопросы</h2>
+            <div class="accordion" id="workshop-faq">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-booking" aria-expanded="true" aria-controls="faq-booking">Можно приехать без записи?</button>
+                </h3>
+                <div id="faq-booking" class="accordion-collapse collapse show" data-bs-parent="#workshop-faq">
+                  <div class="accordion-body">Лучше записаться заранее, чтобы согласовать время осмотра.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-price" aria-expanded="false" aria-controls="faq-price">Запчасти включены в цену?</button>
+                </h3>
+                <div id="faq-price" class="accordion-collapse collapse" data-bs-parent="#workshop-faq">
+                  <div class="accordion-body">Цены указаны за работу. Стоимость нужных деталей обсуждается после осмотра.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-service" aria-expanded="false" aria-controls="faq-service">Что выбрать, если причина поломки непонятна?</button>
+                </h3>
+                <div id="faq-service" class="accordion-collapse collapse" data-bs-parent="#workshop-faq">
+                  <div class="accordion-body">Начни с <a href="product.html#checkup">диагностики</a> и опиши, когда проявляется проблема.</div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer border-top mt-4 py-4">
+    <div class="container d-flex flex-wrap gap-3 justify-content-between align-items-center">
+      <div><strong>Велошаг</strong><span class="text-body-secondary ms-2">Учебный проект</span></div>
+      <a href="contacts.html">График и ответы на вопросы</a>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

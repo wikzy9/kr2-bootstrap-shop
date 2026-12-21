@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог услуг — Велошаг</title>
+  <meta name="description" content="Услуги веломастерской по категориям: обслуживание и ремонт. Цены и сроки.">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable skip-link" href="#main">К содержимому</a>
+  <header class="site-header border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-inline-flex align-items-center gap-2" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span> Велошаг
+      </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu" aria-controls="site-menu" aria-expanded="false" aria-label="Открыть или закрыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="site-menu">
+          <ul class="navbar-nav ms-auto gap-md-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalog.html" aria-current="page">Услуги</a></li>
+            <li class="nav-item"><a class="nav-link" href="order.html">Запись</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1" id="main">
+    <section class="container py-5" aria-labelledby="catalog-title">
+      <div class="page-intro mb-4">
+        <h1 class="display-5 fw-semibold" id="catalog-title">Услуги и цены</h1>
+        <p class="lead text-body-secondary mb-0">В каталоге указаны цены за работу. Запчасти рассчитываются отдельно после осмотра.</p>
+      </div>
+
+      <ul class="nav nav-tabs mb-4" id="service-tabs" role="tablist" aria-label="Категории услуг">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="maintenance-tab" data-bs-toggle="tab" data-bs-target="#maintenance" type="button" role="tab" aria-controls="maintenance" aria-selected="true">Обслуживание</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="repair-tab" data-bs-toggle="tab" data-bs-target="#repair" type="button" role="tab" aria-controls="repair" aria-selected="false">Ремонт</button>
+        </li>
+      </ul>
+      <div class="tab-content">
+        <section class="tab-pane active" id="maintenance" role="tabpanel" aria-labelledby="maintenance-tab" tabindex="0">
+          <h2 class="visually-hidden">Обслуживание</h2>
+          <div class="row g-3">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card service-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex gap-2 flex-wrap justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill service-badge">Комплекс</span>
+                  <span class="small text-body-secondary">1–2 часа</span>
+                </div>
+                <h3 class="card-title h5">Сезонное ТО</h3>
+                <p class="card-text text-body-secondary mb-4">Осмотр основных узлов, настройка тормозов и переключателей, смазка цепи.</p>
+                <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap border-top pt-3 mt-auto">
+                  <strong class="service-price">2 900 ₽</strong>
+                  <a class="btn btn-outline-primary btn-sm" href="product.html#season" aria-label="Подробнее: Сезонное ТО">Подробнее</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card service-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex gap-2 flex-wrap justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill service-badge">Осмотр</span>
+                  <span class="small text-body-secondary">до 30 мин</span>
+                </div>
+                <h3 class="card-title h5">Диагностика</h3>
+                <p class="card-text text-body-secondary mb-4">Проверим износ деталей и люфты, составим список работ и посчитаем смету.</p>
+                <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap border-top pt-3 mt-auto">
+                  <strong class="service-price">700 ₽</strong>
+                  <a class="btn btn-outline-primary btn-sm" href="product.html#checkup" aria-label="Подробнее: Диагностика">Подробнее</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card service-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex gap-2 flex-wrap justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill service-badge">Уход</span>
+                  <span class="small text-body-secondary">от 45 мин</span>
+                </div>
+                <h3 class="card-title h5">Очистка трансмиссии</h3>
+                <p class="card-text text-body-secondary mb-4">Очистим цепь, звёзды и ролики переключателя, затем нанесём смазку.</p>
+                <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap border-top pt-3 mt-auto">
+                  <strong class="service-price">1 200 ₽</strong>
+                  <a class="btn btn-outline-primary btn-sm" href="product.html#drivetrain" aria-label="Подробнее: Очистка трансмиссии">Подробнее</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          </div>
+        </section>
+        <section class="tab-pane" id="repair" role="tabpanel" aria-labelledby="repair-tab" tabindex="0">
+          <h2 class="visually-hidden">Ремонт</h2>
+          <div class="row g-3">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card service-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex gap-2 flex-wrap justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill service-badge">Тормоза</span>
+                  <span class="small text-body-secondary">от 30 мин</span>
+                </div>
+                <h3 class="card-title h5">Настройка тормозов</h3>
+                <p class="card-text text-body-secondary mb-4">Настроим положение колодок и ход ручек, проверим работу тормозов.</p>
+                <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap border-top pt-3 mt-auto">
+                  <strong class="service-price">от 800 ₽</strong>
+                  <a class="btn btn-outline-primary btn-sm" href="product.html#brakes" aria-label="Подробнее: Настройка тормозов">Подробнее</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card service-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex gap-2 flex-wrap justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill service-badge">Колёса</span>
+                  <span class="small text-body-secondary">от 20 мин</span>
+                </div>
+                <h3 class="card-title h5">Замена камеры</h3>
+                <p class="card-text text-body-secondary mb-4">Проверим покрышку изнутри и установим новую камеру.</p>
+                <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap border-top pt-3 mt-auto">
+                  <strong class="service-price">от 500 ₽</strong>
+                  <a class="btn btn-outline-primary btn-sm" href="product.html#wheel" aria-label="Подробнее: Замена камеры">Подробнее</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card service-card h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex gap-2 flex-wrap justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill service-badge">Колёса</span>
+                  <span class="small text-body-secondary">от 45 мин</span>
+                </div>
+                <h3 class="card-title h5">Правка колеса</h3>
+                <p class="card-text text-body-secondary mb-4">Устраним небольшое биение обода и проверим натяжение спиц.</p>
+                <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap border-top pt-3 mt-auto">
+                  <strong class="service-price">от 1 000 ₽</strong>
+                  <a class="btn btn-outline-primary btn-sm" href="product.html#true-wheel" aria-label="Подробнее: Правка колеса">Подробнее</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="alert alert-secondary mt-4 mb-0" role="note">Если не знаешь причину поломки, начни с <a class="alert-link" href="product.html#checkup">диагностики</a>.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer border-top mt-4 py-4">
+    <div class="container d-flex flex-wrap gap-3 justify-content-between align-items-center">
+      <div><strong>Велошаг</strong><span class="text-body-secondary ms-2">Учебный проект</span></div>
+      <a href="contacts.html">График и ответы на вопросы</a>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись в мастерскую — Велошаг</title>
+  <meta name="description" content="Демонстрационная форма заявки на обслуживание или ремонт велосипеда.">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable skip-link" href="#main">К содержимому</a>
+  <header class="site-header border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-inline-flex align-items-center gap-2" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span> Велошаг
+      </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu" aria-controls="site-menu" aria-expanded="false" aria-label="Открыть или закрыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="site-menu">
+          <ul class="navbar-nav ms-auto gap-md-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalog.html">Услуги</a></li>
+            <li class="nav-item"><a class="nav-link active" href="order.html" aria-current="page">Запись</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1" id="main">
+    <section class="container py-5" aria-labelledby="order-title">
+      <div class="page-intro mb-4">
+        <h1 class="display-5 fw-semibold" id="order-title">Запись в мастерскую</h1>
+        <p class="lead text-body-secondary mb-0">Выбери услугу и опиши, что нужно проверить.</p>
+      </div>
+      <div class="row g-4 align-items-start">
+        <div class="col-12 col-lg-8">
+          <div class="card">
+            <div class="card-body p-3 p-md-4">
+              <form id="order-form" method="post" aria-describedby="order-note">
+                <h2 class="h4 mb-3">Заявка на ремонт</h2>
+                <p id="order-note" class="small text-body-secondary">Используй вымышленные данные. Поля со звёздочкой обязательны.</p>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="name">Имя <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="name" name="name" autocomplete="name" maxlength="80" required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="email">Электронная почта <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="phone">Телефон <span aria-hidden="true">*</span></label>
+                    <div class="input-group">
+                      <span class="input-group-text" id="phone-prefix">+7</span>
+                      <input class="form-control" id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" aria-describedby="phone-prefix phone-help" required>
+                    </div>
+                    <div id="phone-help" class="form-text">10 цифр после +7, без пробелов.</div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="service">Услуга <span aria-hidden="true">*</span></label>
+                    <select class="form-select" id="service" name="service" required>
+                      <option value="" selected disabled>Выбери услугу</option>
+                      <option value="season">Сезонное ТО</option>
+                      <option value="checkup">Диагностика</option>
+                      <option value="drivetrain">Очистка трансмиссии</option>
+                      <option value="brakes">Настройка тормозов</option>
+                      <option value="wheel">Замена камеры</option>
+                      <option value="true-wheel">Правка колеса</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="comment">Комментарий</label>
+                    <textarea class="form-control" id="comment" name="comment" rows="4" maxlength="500" placeholder="Например, передний тормоз задевает обод"></textarea>
+                  </div>
+                </div>
+                <div class="form-check my-3">
+                  <input class="form-check-input" id="consent" name="consent" type="checkbox" required>
+                  <label class="form-check-label" for="consent">Согласен на обработку данных для заявки <span aria-hidden="true">*</span></label>
+                </div>
+                <button class="btn btn-primary" type="submit" disabled>Отправить пробную заявку</button>
+                <noscript><p class="small mt-3 mb-0">Для проверки заявки включи JavaScript.</p></noscript>
+              </form>
+
+              <div class="alert alert-success mb-3" id="order-result" role="status" tabindex="-1" hidden>
+                <h2 class="alert-heading h5">Форма заполнена</h2>
+                <p class="mb-1">Выбранная услуга: <strong id="confirmed-service"></strong>.</p>
+                <p class="mb-0">Это пробная заявка. Данные не отправляются и не сохраняются сайтом.</p>
+              </div>
+              <button class="btn btn-outline-primary" type="button" id="new-order" hidden>Заполнить ещё раз</button>
+            </div>
+          </div>
+        </div>
+        <aside class="col-12 col-lg-4" aria-labelledby="order-help-title">
+          <div class="section-tint rounded-3 p-4">
+            <h2 class="h5" id="order-help-title">Что указать в комментарии</h2>
+            <p class="text-body-secondary">Напиши модель велосипеда и когда появляется проблема. Например, цепь перескакивает только при подъёме.</p>
+            <a href="contacts.html#questions">Ответы на вопросы о визите</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer border-top mt-4 py-4">
+    <div class="container d-flex flex-wrap gap-3 justify-content-between align-items-center">
+      <div><strong>Велошаг</strong><span class="text-body-secondary ms-2">Учебный проект</span></div>
+      <a href="contacts.html">График и ответы на вопросы</a>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>
